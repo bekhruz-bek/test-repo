@@ -1,0 +1,11 @@
+{
+  "name": "simple-node-site",
+  "version": "1.0.0",
+  "description": "A minimal Node.js website serving one endpoint with an HTML response",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "bekhruz-bek",
+  "license": "MIT"
+}
